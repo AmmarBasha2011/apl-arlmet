@@ -1,0 +1,20 @@
+{
+  "name": "arlmet",
+  "package": "arlmet",
+  "version": "1.0.0",
+  "title": "مكتبة arlmet للغة APL",
+  "description": "مكتبة arlmet للغة APL. كلمات عربية للغة APL تلف حزمة arlmet.",
+  "entry": "arlmet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arlmet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arlmet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arlmet"
+}

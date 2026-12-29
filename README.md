@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة arlmet للغة APL
 
 مكتبة arlmet للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arlmet`.
